@@ -15,3 +15,5 @@ See the query results [here](http://lofar-ld.lofarpipelines-astron.surf-hosted.n
 In addition, one can view the FAIR Data Point RDF-based metadata hierarchy in the Faceted Browser:
 
 [FDP](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Ffdp) -> [Catalog](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fcatalog%2Fastron-01) -> [Dataset](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdataset%2Flofar-lta-dbview) -> [Distribution](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdistribution%2Flofar-lta-dbview-sparql)
+
+Some documentation on the data(base) model and "semantification" can be found [here](https://github.com/EOSC-LOFAR/LTA).

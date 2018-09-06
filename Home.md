@@ -13,7 +13,8 @@ Example SPARQL query: `SELECT * FROM <https://lta-dbview.lofar.eu/> WHERE {?s ?p
 
 See the query results (RDF triples) [here](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/sparql?default-graph-uri=&query=select+*+from+%3Chttps%3A%2F%2Flta-dbview.lofar.eu%2F%3E+where+%7B%3Fs+%3Fp+%3Fo%7D&should-sponge=&format=text%2Fx-html%2Btr&timeout=0&debug=on) or browse through the data using the Faceted Browser (e.g. starting from [LOFAR](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Fdbpedia.org%2Fresource%2FLOFAR&sid=1), an [observation](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fobservation%2F86578&sid=12) or an [object](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fobject%2F11BE94DD0F816E13E053C416A9C3A1BC&sid=19&urilookup=1))
 
-Machine-readable descriptions about LOFAR data provided by the FAIR Data Point is available from the Faceted Browser:
+Machine-readable descriptions of LOFAR (meta)data, as provided by the FAIR Data Point service, are also available for browsing using the Virtuoso's Faceted Browser:
+
 * [FDP](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Ffdp&sid=1&urilookup=1)
   * [Catalog](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fcatalog%2Fastron-01&sid=1)
     * [Dataset](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdataset%2Flofar-lta-dbview&sid=1)

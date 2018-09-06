@@ -23,4 +23,4 @@ Machine-readable descriptions about LOFAR data provided by the FAIR Data Point i
         * [CSV dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdistribution%2Flofar-lta-dbview-csvdump)
         * [SQL dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdistribution%2Flofar-lta-dbview-sqldump)
 
-LOFAR DBVIew database model and "semantification" process is described [here](https://github.com/EOSC-LOFAR/LTA).
+LOFAR DBView database model and "semantification" process is described [here](https://github.com/EOSC-LOFAR/LTA).

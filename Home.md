@@ -11,16 +11,16 @@ RDF graph IRI: `https://lta-dbview.lofar.eu/`
 
 Example SPARQL query: `SELECT * FROM <https://lta-dbview.lofar.eu/> WHERE {?s ?p ?o}`
 
-See the query results (RDF triples) [here](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/sparql?default-graph-uri=&query=select+*+from+%3Chttps%3A%2F%2Flta-dbview.lofar.eu%2F%3E+where+%7B%3Fs+%3Fp+%3Fo%7D&should-sponge=&format=text%2Fx-html%2Btr&timeout=0&debug=on) or browse through the data using the Faceted Browser (e.g. starting from [LOFAR](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Fdbpedia.org%2Fresource%2FLOFAR&sid=20&urilookup=1), an [observation](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fobservation%2F86578&sid=12) or an [object](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fobject%2F11BE94DD0F816E13E053C416A9C3A1BC&sid=19&urilookup=1))
+See the query results (RDF triples) [here](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/sparql?default-graph-uri=&query=select+*+from+%3Chttps%3A%2F%2Flta-dbview.lofar.eu%2F%3E+where+%7B%3Fs+%3Fp+%3Fo%7D&should-sponge=&format=text%2Fx-html%2Btr&timeout=0&debug=on) or browse through the data using the Faceted Browser (e.g. starting from [LOFAR](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Fdbpedia.org%2Fresource%2FLOFAR&sid=1), an [observation](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fobservation%2F86578&sid=12) or an [object](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fobject%2F11BE94DD0F816E13E053C416A9C3A1BC&sid=19&urilookup=1))
 
 Machine-readable descriptions about LOFAR data provided by the FAIR Data Point is available from the Faceted Browser:
-* [FDP](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Ffdp)
-  * [Catalog](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fcatalog%2Fastron-01)
-    * [Dataset](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdataset%2Flofar-lta-dbview)
+* [FDP](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Ffdp&sid=1&urilookup=1)
+  * [Catalog](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fcatalog%2Fastron-01&sid=1)
+    * [Dataset](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdataset%2Flofar-lta-dbview&sid=1)
       * Distribution
-        * [SPARQL endpoint](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdistribution%2Flofar-lta-dbview-sparql)
-        * [RDF dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdistribution%2Flofar-lta-dbview-rdfdump)
-        * [CSV dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdistribution%2Flofar-lta-dbview-csvdump)
-        * [SQL dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdistribution%2Flofar-lta-dbview-sqldump)
+        * [SPARQL endpoint](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdistribution%2Flofar-lta-dbview-sparql&sid=1)
+        * [RDF dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdistribution%2Flofar-lta-dbview-rdfdump&sid=1)
+        * [CSV dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdistribution%2Flofar-lta-dbview-csvdump&sid=1)
+        * [SQL dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdistribution%2Flofar-lta-dbview-sqldump&sid=1)
 
 The LOFAR DBView database model and the "semantification" process are described [here](https://github.com/EOSC-LOFAR/LTA).

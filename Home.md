@@ -2,8 +2,8 @@
 
 | service | URL |
 |---------|-----|
-| FAIR Data Point | http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8080/ |
-| Virtuoso Conductor (admin) | http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/conductor/|
+| FAIR Data Point | http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8080 |
+| Virtuoso Conductor (admin) | http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/conductor|
 | Virtuoso SPARQL Endpoint | http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/sparql |
 | Virtuoso Linked Data/Faceted Browser | http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/fct |
 

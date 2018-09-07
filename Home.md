@@ -23,3 +23,5 @@ Machine-readable descriptions of LOFAR (meta)data, as provided by the FAIR Data 
         * [RDF dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdistribution%2Flofar-lta-dbview-rdfdump&sid=1)
         * [CSV dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdistribution%2Flofar-lta-dbview-csvdump&sid=1)
         * [SQL dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdistribution%2Flofar-lta-dbview-sqldump&sid=1)
+
+Additional documentation can be found [here](https://github.com/EOSC-LOFAR/LTA).

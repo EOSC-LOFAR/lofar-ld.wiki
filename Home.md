@@ -18,7 +18,7 @@ Machine-readable descriptions of LOFAR (meta)data, as provided by the FAIR Data 
 * [FDP](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Ffdp&sid=1&urilookup=1)
   * [Catalog](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fcatalog%2Fastron-01&sid=1)
     * [Dataset](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdataset%2Flofar-lta-dbview&sid=1)
-      * Distribution
+      * Distribution(s)
         * [SPARQL endpoint](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdistribution%2Flofar-lta-dbview-sparql&sid=1)
         * [RDF dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdistribution%2Flofar-lta-dbview-rdfdump&sid=1)
         * [CSV dump](http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Flofar-ld.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fdistribution%2Flofar-lta-dbview-csvdump&sid=1)
